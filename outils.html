@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Outils · PianoGlow Hub</title>
+<meta name="description" content="Outils et add-ons pour PianoGlow : générateurs d'exercices MusicXML, packs pour petits claviers, liens communautaires.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="index.html"><span>PianoGlow</span> Hub</a>
+  <nav class="main">
+    <a href="index.html">Accueil</a>
+    <a href="morceaux.html">Morceaux</a>
+    <a href="astuces.html">Astuces</a>
+    <a href="outils.html" aria-current="page">Outils</a>
+  </nav>
+</div></header>
+
+<main class="wrap">
+  <section>
+    <h2>Packs de morceaux</h2>
+    <div class="grid">
+      <div class="card"><h3>Échauffement</h3><p>Positions des cinq doigts dans les 12 tonalités, et Hanon n°1 adapté à 37 touches. Doigtés inclus.</p><a class="more" href="morceaux.html?pack=echauffement">Ouvrir →</a></div>
+      <div class="card"><h3>Tonalités majeures et mineures</h3><p>Les 24 tonalités : gamme, arpège et renversements, avec doigtés.</p><a class="more" href="morceaux.html?pack=tonalites-majeures">Ouvrir →</a></div>
+      <div class="card"><h3>Jazz</h3><p>Arpèges de septième, ii-V-I en shells et en voicings sans fondamentale, gamme blues, et grilles de standards (accords seulement).</p><a class="more" href="morceaux.html?pack=jazz">Ouvrir →</a></div>
+      <div class="card"><h3>Bossa nova</h3><p>Le rythme bossa sur ii-V-I dans les 12 tonalités, puis les grilles de Jobim, d'après des grilles vérifiées.</p><a class="more" href="morceaux.html?pack=bossa-nova">Ouvrir →</a></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Générateurs d'exercices</h2>
+    <p>Tous les fichiers de la base sont produits par des scripts Python (sans dépendance, sauf Pillow pour les miniatures). Tu peux les modifier pour créer tes propres exercices : autre étendue de clavier, autre tempo, autres grilles d'accords.</p>
+    <div class="grid">
+      <div class="card"><h3>gen_exercices.py</h3><p>Échauffement, gammes, arpèges et accords dans les 24 tonalités. Contient aussi le moteur MusicXML : grand portée, doigtés, poutres, armures.</p></div>
+      <div class="card"><h3>gen_jazz.py</h3><p>Voicings (shells, sans fondamentale A/B), conduite des voix, noms d'accords, grilles de standards, mesures en 4/4 ou en 5/4.</p></div>
+      <div class="card"><h3>gen_bossa.py</h3><p>Rythme bossa (basse fondamentale-quinte, accords en 3+3+2 avec anticipation) et grilles de standards bossa nova.</p></div>
+    </div>
+    <p>Tu les trouveras dans <code class="set">outils/generateurs/</code> du dépôt. Pour ajouter une grille, écris-la sous la forme <code class="set">"D:m7 | G:7 | C:maj7 C:7 | …"</code>, une mesure entre deux barres. Les fichiers générés vérifient automatiquement l'étendue du clavier et la durée de chaque mesure.</p>
+  </section>
+
+  <section>
+    <h2>Communauté et liens utiles</h2>
+    <div class="grid">
+      <div class="card"><h3>Site officiel</h3><p>Version navigateur, partitions QWERTY, présentation du jeu.</p><a class="more" href="https://pianoglow.com" rel="noopener">pianoglow.com →</a></div>
+      <div class="card"><h3>Discord officiel</h3><p>Le principal lieu d'échange de la communauté.</p><a class="more" href="https://discord.gg/pianoglow" rel="noopener">Rejoindre →</a></div>
+      <div class="card"><h3>Steam Workshop</h3><p>Morceaux partagés par les joueurs, à installer depuis Steam.</p><a class="more" href="https://store.steampowered.com/app/3499520/" rel="noopener">Page Steam →</a></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Contribuer</h2>
+    <p>Tu as une grille, un exercice ou une astuce ? Les grilles doivent venir d'une source vérifiable : un Real Book, un songbook ou une grille publiée, avec les mesures. Pour les morceaux protégés, on ne publie que les accords, jamais la mélodie ni les paroles.</p>
+  </section>
+</main>
+
+<footer class="site"><div class="wrap">
+  PianoGlow Hub est un site de fans, non officiel. Il n'est ni affilié à PianoGlow ni approuvé par ses créateurs.
+</div></footer>
+</body>
+</html>

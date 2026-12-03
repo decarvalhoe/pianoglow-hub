@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Morceaux · PianoGlow Hub</title>
+<meta name="description" content="Base de morceaux et d'exercices MusicXML pour PianoGlow : gammes, jazz, bossa nova, filtrables par difficulté et taille de clavier.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="index.html"><span>PianoGlow</span> Hub</a>
+  <nav class="main">
+    <a href="index.html">Accueil</a>
+    <a href="morceaux.html" aria-current="page">Morceaux</a>
+    <a href="astuces.html">Astuces</a>
+    <a href="outils.html">Outils</a>
+  </nav>
+</div></header>
+
+<main class="wrap">
+  <section>
+    <h2>Base de morceaux</h2>
+    <p>Télécharge un fichier, puis dans PianoGlow : <strong>Songs → Local Files</strong> pour l'ouvrir. Tu peux aussi pointer le jeu sur le dossier qui les contient. Chaque fiche indique l'étendue utilisée : le nombre de touches nécessaires et les notes la plus grave et la plus aiguë.</p>
+
+    <div class="filters">
+      <input class="search" id="q" type="search" placeholder="Rechercher un titre, un accord (ex. Cmaj7), un auteur…" aria-label="Rechercher">
+      <select id="pack" aria-label="Style"><option value="">Tous les styles</option></select>
+      <select id="level" aria-label="Difficulté">
+        <option value="">Toutes difficultés</option>
+        <option value="Beginner">Débutant</option>
+        <option value="Normal">Normal</option>
+        <option value="Intermediate">Intermédiaire</option>
+        <option value="Hard">Difficile</option>
+      </select>
+      <select id="keys" aria-label="Taille du clavier">
+        <option value="">Tous claviers</option>
+        <option value="25">25 touches</option>
+        <option value="32">32 touches</option>
+        <option value="37">37 touches</option>
+        <option value="49">49 touches</option>
+        <option value="61">61 touches</option>
+      </select>
+    </div>
+    <div class="count" id="count" aria-live="polite"></div>
+    <div class="songs" id="songs"></div>
+    <noscript><p class="note">La recherche demande JavaScript. La liste brute est dans <a href="data/morceaux.json">data/morceaux.json</a>.</p></noscript>
+  </section>
+</main>
+
+<footer class="site"><div class="wrap">
+  PianoGlow Hub est un site de fans, non officiel. Il n'est ni affilié à PianoGlow ni approuvé par ses créateurs.
+  Les grilles de standards ne contiennent que les accords, sans mélodie ni paroles.
+</div></footer>
+<script src="assets/morceaux.js"></script>
+</body>
+</html>

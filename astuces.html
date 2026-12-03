@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Astuces · PianoGlow Hub</title>
+<meta name="description" content="Astuces et réglages PianoGlow : petit clavier MIDI, doigtés, mains 3D, import de morceaux, boucles et entraînement.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="index.html"><span>PianoGlow</span> Hub</a>
+  <nav class="main">
+    <a href="index.html">Accueil</a>
+    <a href="morceaux.html">Morceaux</a>
+    <a href="astuces.html" aria-current="page">Astuces</a>
+    <a href="outils.html">Outils</a>
+  </nav>
+</div></header>
+
+<main class="wrap">
+  <section>
+    <h2>Astuces et réglages</h2>
+    <p class="note">Les noms de réglages sont écrits en anglais, comme dans les menus du jeu (version de décembre 2026). Leur place exacte peut changer d'une mise à jour à l'autre. Si un nom a changé, signale-le.</p>
+    <nav class="toc">
+      <a href="#petit-clavier">Petit clavier MIDI</a>
+      <a href="#doigtes">Doigtés et mains</a>
+      <a href="#importer">Importer ses morceaux</a>
+      <a href="#pratiquer">Pratiquer efficacement</a>
+      <a href="#modes">Modes d'entraînement</a>
+      <a href="#jazz">Jazz et swing</a>
+    </nav>
+
+    <h2 id="petit-clavier">Jouer avec un petit clavier (25, 37, 49 touches)</h2>
+    <div class="card tip">
+      <h3>1. Indiquer la taille du clavier</h3>
+      <ol>
+        <li><code class="set">Settings → System → Key Count</code> : mets le nombre de touches de ton clavier (37 pour un Akai MPK Mini Plus).</li>
+        <li>La fenêtre <code class="set">Match My Keyboard</code> s'ouvre : appuie sur la touche la plus grave, puis sur la plus aiguë de ton clavier.</li>
+        <li>Laisse <code class="set">Auto Starting Note</code> activé. Si tu changes d'octave avec les boutons <kbd>Octave −/+</kbd> de ton clavier, le jeu décale son clavier pour suivre.</li>
+      </ol>
+    </div>
+    <div class="card tip">
+      <h3>2. Ramener les notes qui dépassent</h3>
+      <ul>
+        <li><code class="set">Fit Notes To Keyboard</code> (réglages des modes Pratique et Lecture, activé par défaut) : les notes trop graves ou trop aiguës sont ramenées dans le clavier affiché. Ce réglage ne fonctionne que si <code class="set">Key Count</code> est bien réglé.</li>
+        <li>Pour adapter un morceau une fois pour toutes : éditeur MIDI → <code class="set">Fit To Smaller Keyboard</code>. Il réarrange le morceau en gardant la mélodie, les accords et la séparation des mains, puis enregistre un MIDI adapté. Cible réglable de 25 à 76 touches. Cette fonction fait partie de la version payante.</li>
+      </ul>
+    </div>
+    <div class="card tip">
+      <h3>3. Choisir des morceaux qui tiennent déjà</h3>
+      <p>Dans la <a href="morceaux.html?keys=37">base de morceaux</a>, le filtre « 37 touches » n'affiche que les fichiers dont toute l'étendue tient sur ton clavier : aucune adaptation nécessaire.</p>
+    </div>
+
+    <h2 id="doigtes">Doigtés, position des mains</h2>
+    <div class="card tip">
+      <h3>Voir quel doigt joue quelle note</h3>
+      <ul>
+        <li><code class="set">Show Finger Numbers</code> : affiche les numéros de doigts sur la partition et sur les notes qui tombent (1 = pouce, 5 = auriculaire).</li>
+        <li>La source du doigté a trois choix. <em>AI suggestions</em> : calculé par l'IA. <em>Sheet + AI</em> : doigtés écrits dans la partition, complétés par l'IA. <em>Sheet Only</em> : doigtés écrits seulement. Avec les fichiers de ce site qui contiennent des doigtés, choisis <em>Sheet + AI</em>.</li>
+        <li><code class="set">AI Fingering (Beta)</code> : calcule un doigté pour chaque note en limitant les sauts de la main.</li>
+      </ul>
+    </div>
+    <div class="card tip">
+      <h3>Mains 3D virtuelles</h3>
+      <p>Des mains 3D jouent le morceau à ta place : on voit le passage du pouce, les extensions et les déplacements de la main. Regarde d'abord un passage difficile en lecture au ralenti, puis joue-le.</p>
+    </div>
+    <div class="card tip">
+      <h3>Corriger un doigté</h3>
+      <p>Crayon d'annotation sur la partition → outil « doigt » → clique sur une note pour choisir son doigt. Tes doigtés sont enregistrés pour ce morceau, et sur ton compte si tu es connecté.</p>
+    </div>
+
+    <h2 id="importer">Importer ses propres morceaux</h2>
+    <div class="card tip">
+      <ul>
+        <li>Formats lus : <strong>MIDI</strong> et <strong>MusicXML</strong> (.musicxml, .xml).</li>
+        <li><code class="set">Songs → Local Files</code> pour un fichier, ou pointe le jeu sur un dossier entier.</li>
+        <li>Préfère le MusicXML au MIDI quand tu as le choix : il contient la séparation des mains, les noms d'accords et les doigtés.</li>
+        <li>Pour partager : bouton <strong>Steam Workshop</strong> du menu principal. La publication est publique et liée à ton compte Steam. Pour modifier un élément, mets-le à jour au lieu de le republier, sinon il apparaît en double.</li>
+      </ul>
+    </div>
+
+    <h2 id="pratiquer">Pratiquer efficacement</h2>
+    <div class="card tip">
+      <ul>
+        <li><strong>Boucle</strong> : marque le début et la fin d'un passage difficile pour le répéter, puis enregistre la boucle pour la retrouver la fois suivante.</li>
+        <li><code class="set">Pause Until Scored</code> : le jeu attend que tu joues le bon accord. Trois choix : une fois après une reprise, après chaque accord, ou jamais. « Après chaque accord » est idéal pour déchiffrer.</li>
+        <li>Coupe les notes qui tombent pour jouer seulement d'après les touches allumées, puis seulement d'après la partition : c'est un bon entraînement à la lecture.</li>
+        <li>Crayon d'annotation : dessine, surligne ou écris sur la partition. Tes marques sont enregistrées pour ce morceau.</li>
+        <li>Une main à la fois : coupe la piste de l'autre main dans les réglages des pistes, puis assemble.</li>
+      </ul>
+    </div>
+
+    <h2 id="modes">Modes d'entraînement intégrés</h2>
+    <div class="card tip">
+      <ul>
+        <li><strong>Scales &amp; Arpeggios</strong> : gammes et arpèges guidés, avec les doigts numérotés sur les touches allumées. Une courte leçon de posture montre deux erreurs fréquentes : le poignet trop haut, et le pouce ou l'auriculaire qui se lèvent.</li>
+        <li><strong>Chord Labs</strong> : accords et gammes affichés sur le clavier avec les numéros de doigts, pour la main de ton choix.</li>
+        <li>Entraînement de l'oreille, du rythme et des accords, et lecture de partition (<em>Sheet Music Trainer</em>).</li>
+      </ul>
+    </div>
+
+    <h2 id="jazz">Jazz et swing</h2>
+    <div class="card tip">
+      <p>PianoGlow joue actuellement les croches swing comme des croches droites. Sur les grilles de jazz, garde le métronome et pense le swing toi-même. Les fichiers bossa nova de la base sont en croches droites et ne posent pas ce problème.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site"><div class="wrap">
+  PianoGlow Hub est un site de fans, non officiel. Il n'est ni affilié à PianoGlow ni approuvé par ses créateurs.
+</div></footer>
+</body>
+</html>

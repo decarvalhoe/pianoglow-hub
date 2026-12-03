@@ -1,0 +1,267 @@
+{
+ "echauffement/01-positions-des-cinq-doigts.musicxml": {
+  "name": "Positions des cinq doigts",
+  "difficulty": "Beginner",
+  "credit": null
+ },
+ "echauffement/02-hanon-n1.musicxml": {
+  "name": "Hanon n°1",
+  "difficulty": "Normal",
+  "credit": null
+ },
+ "tonalites-majeures/01-do-majeur.musicxml": {
+  "name": "Do majeur",
+  "difficulty": "Beginner",
+  "credit": null
+ },
+ "tonalites-majeures/02-sol-majeur.musicxml": {
+  "name": "Sol majeur",
+  "difficulty": "Beginner",
+  "credit": null
+ },
+ "tonalites-majeures/03-re-majeur.musicxml": {
+  "name": "Ré majeur",
+  "difficulty": "Normal",
+  "credit": null
+ },
+ "tonalites-majeures/04-la-majeur.musicxml": {
+  "name": "La majeur",
+  "difficulty": "Normal",
+  "credit": null
+ },
+ "tonalites-majeures/05-mi-majeur.musicxml": {
+  "name": "Mi majeur",
+  "difficulty": "Normal",
+  "credit": null
+ },
+ "tonalites-majeures/06-si-majeur.musicxml": {
+  "name": "Si majeur",
+  "difficulty": "Intermediate",
+  "credit": null
+ },
+ "tonalites-majeures/07-fa-diese-majeur.musicxml": {
+  "name": "Fa dièse majeur",
+  "difficulty": "Intermediate",
+  "credit": null
+ },
+ "tonalites-majeures/08-re-bemol-majeur.musicxml": {
+  "name": "Ré bémol majeur",
+  "difficulty": "Intermediate",
+  "credit": null
+ },
+ "tonalites-majeures/09-la-bemol-majeur.musicxml": {
+  "name": "La bémol majeur",
+  "difficulty": "Intermediate",
+  "credit": null
+ },
+ "tonalites-majeures/10-mi-bemol-majeur.musicxml": {
+  "name": "Mi bémol majeur",
+  "difficulty": "Normal",
+  "credit": null
+ },
+ "tonalites-majeures/11-si-bemol-majeur.musicxml": {
+  "name": "Si bémol majeur",
+  "difficulty": "Normal",
+  "credit": null
+ },
+ "tonalites-majeures/12-fa-majeur.musicxml": {
+  "name": "Fa majeur",
+  "difficulty": "Beginner",
+  "credit": null
+ },
+ "tonalites-mineures/01-la-mineur.musicxml": {
+  "name": "La mineur",
+  "difficulty": "Beginner",
+  "credit": null
+ },
+ "tonalites-mineures/02-mi-mineur.musicxml": {
+  "name": "Mi mineur",
+  "difficulty": "Beginner",
+  "credit": null
+ },
+ "tonalites-mineures/03-si-mineur.musicxml": {
+  "name": "Si mineur",
+  "difficulty": "Normal",
+  "credit": null
+ },
+ "tonalites-mineures/04-fa-diese-mineur.musicxml": {
+  "name": "Fa dièse mineur",
+  "difficulty": "Intermediate",
+  "credit": null
+ },
+ "tonalites-mineures/05-do-diese-mineur.musicxml": {
+  "name": "Do dièse mineur",
+  "difficulty": "Intermediate",
+  "credit": null
+ },
+ "tonalites-mineures/06-sol-diese-mineur.musicxml": {
+  "name": "Sol dièse mineur",
+  "difficulty": "Intermediate",
+  "credit": null
+ },
+ "tonalites-mineures/07-mi-bemol-mineur.musicxml": {
+  "name": "Mi bémol mineur",
+  "difficulty": "Intermediate",
+  "credit": null
+ },
+ "tonalites-mineures/08-si-bemol-mineur.musicxml": {
+  "name": "Si bémol mineur",
+  "difficulty": "Intermediate",
+  "credit": null
+ },
+ "tonalites-mineures/09-fa-mineur.musicxml": {
+  "name": "Fa mineur",
+  "difficulty": "Normal",
+  "credit": null
+ },
+ "tonalites-mineures/10-do-mineur.musicxml": {
+  "name": "Do mineur",
+  "difficulty": "Normal",
+  "credit": null
+ },
+ "tonalites-mineures/11-sol-mineur.musicxml": {
+  "name": "Sol mineur",
+  "difficulty": "Normal",
+  "credit": null
+ },
+ "tonalites-mineures/12-re-mineur.musicxml": {
+  "name": "Ré mineur",
+  "difficulty": "Beginner",
+  "credit": null
+ },
+ "jazz/01-arpeges-de-septieme.musicxml": {
+  "name": "Arpèges de septième",
+  "difficulty": "Normal",
+  "credit": null
+ },
+ "jazz/02-ii-v-i-majeur-shells-et-notes-guides.musicxml": {
+  "name": "ii-V-I majeur (shells et notes guides)",
+  "difficulty": "Normal",
+  "credit": null
+ },
+ "jazz/03-ii-v-i-majeur-voicings-sans-fondamentale.musicxml": {
+  "name": "ii-V-I majeur (voicings sans fondamentale)",
+  "difficulty": "Intermediate",
+  "credit": null
+ },
+ "jazz/04-ii-v-i-mineur-voicings-sans-fondamentale.musicxml": {
+  "name": "ii-V-i mineur (voicings sans fondamentale)",
+  "difficulty": "Intermediate",
+  "credit": null
+ },
+ "jazz/05-gamme-blues.musicxml": {
+  "name": "Gamme blues",
+  "difficulty": "Beginner",
+  "credit": null
+ },
+ "jazz/06-grille-blues-jazz-en-fa.musicxml": {
+  "name": "Grille blues jazz en Fa",
+  "difficulty": "Normal",
+  "credit": null
+ },
+ "jazz/07-grille-blues-jazz-en-si-bemol.musicxml": {
+  "name": "Grille blues jazz en Si bémol",
+  "difficulty": "Normal",
+  "credit": null
+ },
+ "jazz/08-grille-type-autumn-leaves-sol-mineur.musicxml": {
+  "name": "Grille type Autumn Leaves (sol mineur)",
+  "difficulty": "Intermediate",
+  "credit": null
+ },
+ "jazz/09-grille-rhythm-changes-section-a-si-bemol.musicxml": {
+  "name": "Grille Rhythm Changes, section A (Si bémol)",
+  "difficulty": "Hard",
+  "credit": null
+ },
+ "jazz/10-grille-type-all-the-things-you-are-section-a.musicxml": {
+  "name": "Grille type All the Things You Are, section A",
+  "difficulty": "Intermediate",
+  "credit": null
+ },
+ "jazz/11-grille-type-blue-bossa-do-mineur.musicxml": {
+  "name": "Grille type Blue Bossa (do mineur)",
+  "difficulty": "Normal",
+  "credit": null
+ },
+ "jazz/12-grille-type-fly-me-to-the-moon-do.musicxml": {
+  "name": "Grille type Fly Me to the Moon (Do)",
+  "difficulty": "Normal",
+  "credit": null
+ },
+ "jazz/13-grille-type-satin-doll-do.musicxml": {
+  "name": "Grille type Satin Doll (Do)",
+  "difficulty": "Intermediate",
+  "credit": null
+ },
+ "jazz/14-grille-type-take-the-a-train-do.musicxml": {
+  "name": "Grille type Take the A Train (Do)",
+  "difficulty": "Normal",
+  "credit": null
+ },
+ "jazz/15-grille-type-take-five-5-4-mi-bemol-mineur.musicxml": {
+  "name": "Grille type Take Five, 5-4 (mi bémol mineur)",
+  "difficulty": "Intermediate",
+  "credit": "Paul Desmond"
+ },
+ "jazz/16-grille-type-watermelon-man-fa.musicxml": {
+  "name": "Grille type Watermelon Man (Fa)",
+  "difficulty": "Beginner",
+  "credit": "Herbie Hancock"
+ },
+ "bossa-nova/01-rythme-bossa-nova-sur-ii-v-i.musicxml": {
+  "name": "Rythme bossa nova sur ii-V-I",
+  "difficulty": "Normal",
+  "credit": null
+ },
+ "bossa-nova/02-grille-type-garota-de-ipanema-fa.musicxml": {
+  "name": "Grille type Garota de Ipanema (Fa)",
+  "difficulty": "Intermediate",
+  "credit": "Antonio Carlos Jobim / Vinicius de Moraes"
+ },
+ "bossa-nova/03-grille-type-insensatez-re-mineur.musicxml": {
+  "name": "Grille type Insensatez (ré mineur)",
+  "difficulty": "Normal",
+  "credit": "Antonio Carlos Jobim / Vinicius de Moraes"
+ },
+ "bossa-nova/04-grille-type-corcovado-do.musicxml": {
+  "name": "Grille type Corcovado (Do)",
+  "difficulty": "Normal",
+  "credit": "Antonio Carlos Jobim"
+ },
+ "bossa-nova/05-grille-type-samba-de-uma-nota-so-si-bemol.musicxml": {
+  "name": "Grille type Samba de Uma Nota Só (Si bémol)",
+  "difficulty": "Normal",
+  "credit": "Antonio Carlos Jobim / Newton Mendonça"
+ },
+ "bossa-nova/06-grille-type-meditacao-do.musicxml": {
+  "name": "Grille type Meditação (Do)",
+  "difficulty": "Normal",
+  "credit": "Antonio Carlos Jobim / Newton Mendonça"
+ },
+ "bossa-nova/07-grille-type-wave-re.musicxml": {
+  "name": "Grille type Wave (Ré)",
+  "difficulty": "Intermediate",
+  "credit": "Antonio Carlos Jobim"
+ },
+ "bossa-nova/08-grille-type-o-amor-em-paz-once-i-loved-re-mineur.musicxml": {
+  "name": "Grille type O Amor em Paz - Once I Loved (ré mineur)",
+  "difficulty": "Intermediate",
+  "credit": "Antonio Carlos Jobim / Vinicius de Moraes"
+ },
+ "bossa-nova/09-grille-type-triste-la.musicxml": {
+  "name": "Grille type Triste (La)",
+  "difficulty": "Intermediate",
+  "credit": "Antonio Carlos Jobim"
+ },
+ "bossa-nova/10-grille-type-desafinado-fa.musicxml": {
+  "name": "Grille type Desafinado (Fa)",
+  "difficulty": "Hard",
+  "credit": "Antonio Carlos Jobim / Newton Mendonça"
+ },
+ "bossa-nova/11-grille-type-blue-bossa-rythme-bossa-do-mineur.musicxml": {
+  "name": "Grille type Blue Bossa, rythme bossa (do mineur)",
+  "difficulty": "Normal",
+  "credit": "Kenny Dorham"
+ }
+}

@@ -1,0 +1,58 @@
+# PianoGlow Hub
+
+Site communautaire **non officiel** pour [PianoGlow](https://pianoglow.com). Il propose une base de morceaux et d'exercices MusicXML, des astuces de réglage et des outils, c'est-à-dire tout ce que le jeu ne propose pas déjà.
+
+Ce site n'est ni affilié à PianoGlow ni approuvé par ses créateurs.
+
+## Contenu
+
+| Chemin | Rôle |
+|---|---|
+| `index.html`, `morceaux.html`, `astuces.html`, `outils.html` | Pages du site (HTML statique, sans framework) |
+| `assets/` | Feuille de style et script de la base de morceaux |
+| `content/morceaux/<pack>/*.musicxml` | Les morceaux téléchargeables |
+| `content/morceaux/meta.json` | Difficulté et auteur original de chaque morceau |
+| `data/morceaux.json` | Index généré, lu par la page Morceaux |
+| `scripts/` | Import des morceaux et construction de l'index |
+| `outils/generateurs/` | Générateurs Python des exercices, des grilles et des fiches Workshop |
+
+## Voir le site en local
+
+La page Morceaux charge `data/morceaux.json` : il faut donc un serveur web, pas un simple double-clic sur le fichier.
+
+```sh
+python -m http.server 8000
+# puis ouvrir http://localhost:8000
+```
+
+## Ajouter ou régénérer des morceaux
+
+```sh
+# 1. Générer les fichiers dans un dossier de travail (structure "1 - Echauffement", "4 - Jazz"…)
+cd outils/generateurs
+python gen_exercices.py ../../build
+python gen_jazz.py ../../build
+python gen_bossa.py ../../build
+cd ../..
+
+# 2. Les importer dans content/morceaux/ (noms de fichiers sans espaces ni accents)
+python scripts/importer.py build
+
+# 3. Reconstruire l'index du site
+python scripts/construire_index.py
+```
+
+Les difficultés et les auteurs sont lus dans les fiches `Workshop/**/fiches/*.txt` produites par les scripts `gen_workshop*.py` (ces scripts demandent Pillow pour les miniatures). Un morceau ajouté à la main dans `content/morceaux/` apparaît aussi, après l'étape 3.
+
+## Règles de contenu
+
+- Chaque fichier vérifie l'étendue du clavier et la durée de chaque mesure. Le pack de départ tient entièrement sur 37 touches (MIDI 48 à 84).
+- Pour les morceaux protégés par le droit d'auteur, on publie seulement la grille d'accords, sans mélodie ni paroles, sous le titre « Grille type … ».
+- Une grille doit venir d'une source vérifiable, avec les mesures (Real Book, songbook, grille publiée). Pas de grille recopiée de mémoire.
+- Pas de logo, d'image ni de texte repris du jeu ou du site officiel.
+
+## À décider
+
+- Licence du code et licence du contenu (aucune n'est choisie pour l'instant).
+- Hébergement : GitHub Pages (pour un dépôt privé, il faut un compte payant), Netlify, Cloudflare Pages…
+- Nom de domaine.
