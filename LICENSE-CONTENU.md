@@ -26,7 +26,7 @@ et d'indiquer si tu l'as modifié.
 
 ## Ce qui n'est pas couvert
 
-Les fichiers « Grille type … » reprennent la suite d'accords de morceaux dont les
+Les fichiers « Grille type … » et les accompagnements MIDI de standards reprennent la suite d'accords de morceaux dont les
 auteurs gardent leurs droits (indiqués dans chaque fiche). La licence CC BY ne
 porte que sur notre réalisation (voicings, rythmes, arrangement pour 37 touches),
 pas sur les compositions d'origine. Les mélodies et paroles ne sont jamais incluses.

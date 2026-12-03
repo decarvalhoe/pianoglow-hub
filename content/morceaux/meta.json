@@ -316,5 +316,17 @@
   "difficulty": "Normal",
   "credit": "Kenny Dorham",
   "titleEn": "Blue Bossa Changes (C minor) – Bossa Rhythm"
+ },
+ "bossa-nova/12-a-felicidade-accompagnement-bossa-do-mineur.mid": {
+  "name": "A Felicidade, accompagnement bossa (do mineur)",
+  "difficulty": "Intermediate",
+  "credit": "Antonio Carlos Jobim / Vinicius de Moraes",
+  "titleEn": "A Felicidade – Bossa Piano Comping (C minor)"
+ },
+ "bossa-nova/13-eu-pensei-accompagnement-bossa-do-diese-mineur.mid": {
+  "name": "Eu Pensei, accompagnement bossa (do dièse mineur)",
+  "difficulty": "Normal",
+  "credit": "Pedro Mizutani / Skinshape",
+  "titleEn": "Eu Pensei – Bossa Piano Comping (C♯ minor)"
  }
 }

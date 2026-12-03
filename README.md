@@ -13,8 +13,9 @@ Ce site n'est ni affilié à PianoGlow ni approuvé par ses créateurs.
 | `index.html`, `morceaux.html`, `astuces.html`, `outils.html` | Pages du site (HTML statique, sans framework) |
 | `en/` | Version anglaise des pages (`index`, `songs`, `tips`, `tools`) |
 | `assets/` | Feuille de style et script de la base de morceaux |
-| `content/morceaux/<pack>/*.musicxml` | Les morceaux téléchargeables |
+| `content/morceaux/<pack>/*.musicxml`, `*.mid` | Les morceaux téléchargeables |
 | `content/morceaux/meta.json` | Difficulté et auteur original de chaque morceau |
+| `content/meta-manuel.json` | Les mêmes informations pour les fichiers sans fiche Workshop (contributions MIDI) |
 | `data/morceaux.json` | Index généré, lu par la page Morceaux |
 | `scripts/` | Import des morceaux et construction de l'index |
 | `outils/generateurs/` | Générateurs Python des exercices, des grilles et des fiches Workshop |
@@ -50,7 +51,7 @@ Les difficultés et les auteurs sont lus dans les fiches `Workshop/**/fiches/*.t
 ## Règles de contenu
 
 - Chaque fichier vérifie l'étendue du clavier et la durée de chaque mesure. Le pack de départ tient entièrement sur 37 touches (MIDI 48 à 84).
-- Pour les morceaux protégés par le droit d'auteur, on publie seulement la grille d'accords, sans mélodie ni paroles, sous le titre « Grille type … ».
+- Pour les morceaux protégés par le droit d'auteur, on publie seulement la grille d'accords, sans mélodie ni paroles, sous le titre « Grille type … » ou « accompagnement … ».
 - Une grille doit venir d'une source vérifiable, avec les mesures (Real Book, songbook, grille publiée). Pas de grille recopiée de mémoire.
 - Pas de logo, d'image ni de texte repris du jeu ou du site officiel.
 

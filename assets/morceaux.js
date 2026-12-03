@@ -34,6 +34,7 @@ function card(s) {
     `${s.time}`,
     s.tempo && `♩ = ${s.tempo}`,
     `${s.measures} ${T.measures}`,
+    s.format === "MIDI" && "MIDI",
   ].filter(Boolean).map((t) => (t.startsWith("<") ? t : `<span class="tag">${t}</span>`)).join("");
   el.innerHTML = `
     <header>

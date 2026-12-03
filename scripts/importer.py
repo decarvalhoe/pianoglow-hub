@@ -2,8 +2,9 @@
 
 Usage : python scripts/importer.py "C:/Users/.../PianoGlow-Exercices"
 
-Copie chaque .musicxml sous un nom sans espaces ni accents et reprend la
-difficulté et l'auteur original depuis les fiches Workshop, s'il y en a.
+Copie chaque .musicxml et .mid sous un nom sans espaces ni accents et reprend la
+difficulté et l'auteur original depuis les fiches Workshop, s'il y en a, ou depuis
+content/meta-manuel.json pour les fichiers sans fiche (contributions MIDI).
 """
 import json
 import re
@@ -14,6 +15,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DEST = ROOT / "content" / "morceaux"
+MANUEL = ROOT / "content" / "meta-manuel.json"
 PACKS = {
     "1 - Echauffement": "echauffement",
     "2 - Tonalites majeures": "tonalites-majeures",
@@ -48,14 +50,16 @@ def read_fiches(src):
 def main():
     src = Path(sys.argv[1])
     fiches = read_fiches(src)
+    if MANUEL.exists():
+        fiches.update(json.loads(MANUEL.read_text(encoding="utf-8")))
     meta = {}
     for folder, pack in PACKS.items():
         out = DEST / pack
         if out.exists():
             shutil.rmtree(out)
         out.mkdir(parents=True)
-        for f in sorted((src / folder).glob("*.musicxml")):
-            name = slug(f.stem) + ".musicxml"
+        for f in sorted(p for p in (src / folder).iterdir() if p.suffix in (".musicxml", ".mid")):
+            name = slug(f.stem) + f.suffix
             shutil.copyfile(f, out / name)
             meta[f"{pack}/{name}"] = {"name": f.stem[5:], **fiches.get(f"{folder}/{f.name}", {})}
     (DEST / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
