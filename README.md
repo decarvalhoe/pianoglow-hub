@@ -53,7 +53,11 @@ Les difficultés et les auteurs sont lus dans les fiches `Workshop/**/fiches/*.t
 - Une grille doit venir d'une source vérifiable, avec les mesures (Real Book, songbook, grille publiée). Pas de grille recopiée de mémoire.
 - Pas de logo, d'image ni de texte repris du jeu ou du site officiel.
 
+## Licences
+
+- Code (HTML, CSS, JavaScript, Python) : [MIT](LICENSE).
+- Contenu (morceaux, exercices, textes) : [CC BY 4.0](LICENSE-CONTENU.md). Les compositions d'origine des « Grille type … » restent à leurs auteurs.
+
 ## À décider
 
-- Licence du code et licence du contenu (aucune n'est choisie pour l'instant).
 - Nom de domaine.
