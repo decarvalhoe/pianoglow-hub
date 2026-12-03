@@ -2,6 +2,8 @@
 
 Site communautaire **non officiel** pour [PianoGlow](https://pianoglow.com). Il propose une base de morceaux et d'exercices MusicXML, des astuces de réglage et des outils, c'est-à-dire tout ce que le jeu ne propose pas déjà.
 
+En ligne : https://decarvalhoe.github.io/pianoglow-hub/ (GitHub Pages, branche `main`, publié à chaque push).
+
 Ce site n'est ni affilié à PianoGlow ni approuvé par ses créateurs.
 
 ## Contenu
@@ -54,5 +56,4 @@ Les difficultés et les auteurs sont lus dans les fiches `Workshop/**/fiches/*.t
 ## À décider
 
 - Licence du code et licence du contenu (aucune n'est choisie pour l'instant).
-- Hébergement : GitHub Pages (pour un dépôt privé, il faut un compte payant), Netlify, Cloudflare Pages…
 - Nom de domaine.
