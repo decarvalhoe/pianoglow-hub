@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tools · PianoGlow Hub</title>
+<meta name="description" content="Tools and add-ons for PianoGlow: MusicXML exercise generators, packs for small keyboards, community links.">
+<link rel="alternate" hreflang="fr" href="../outils.html">
+<link rel="alternate" hreflang="en" href="tools.html">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="index.html"><span>PianoGlow</span> Hub</a>
+  <nav class="main">
+    <a href="index.html">Home</a>
+    <a href="songs.html">Songs</a>
+    <a href="tips.html">Tips</a>
+    <a href="tools.html" aria-current="page">Tools</a>
+  </nav>
+  <a class="lang" href="../outils.html" hreflang="fr" lang="fr">Français</a>
+</div></header>
+
+<main class="wrap">
+  <section>
+    <h2>Song packs</h2>
+    <div class="grid">
+      <div class="card"><h3>Warm-up</h3><p>Five-finger positions in all 12 keys, and Hanon No. 1 adapted to 37 keys. Fingerings included.</p><a class="more" href="songs.html?pack=echauffement">Open →</a></div>
+      <div class="card"><h3>Major and minor keys</h3><p>All 24 keys: scale, arpeggio and chord inversions, with fingerings.</p><a class="more" href="songs.html?pack=tonalites-majeures">Open →</a></div>
+      <div class="card"><h3>Jazz</h3><p>Seventh-chord arpeggios, ii-V-I shells and rootless voicings, blues scale, and standard chord changes (chords only).</p><a class="more" href="songs.html?pack=jazz">Open →</a></div>
+      <div class="card"><h3>Bossa nova</h3><p>The bossa rhythm on ii-V-I in all 12 keys, then Jobim chord changes taken from verified charts.</p><a class="more" href="songs.html?pack=bossa-nova">Open →</a></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Exercise generators</h2>
+    <p>Every file in the database is produced by Python scripts (no dependencies, except Pillow for thumbnails). Edit them to make your own exercises: another keyboard range, another tempo, other chord changes.</p>
+    <div class="grid">
+      <div class="card"><h3>gen_exercices.py</h3><p>Warm-up, scales, arpeggios and chords in all 24 keys. Also holds the MusicXML engine: grand staff, fingerings, beams, key signatures.</p></div>
+      <div class="card"><h3>gen_jazz.py</h3><p>Voicings (shells, rootless A/B), voice leading, chord symbols, standard chord changes, 4/4 or 5/4 bars.</p></div>
+      <div class="card"><h3>gen_bossa.py</h3><p>Bossa rhythm (root–fifth bass, chords in 3+3+2 with anticipation) and bossa nova standard chord changes.</p></div>
+    </div>
+    <p>You'll find them in <code class="set">outils/generateurs/</code> in the repository (code comments are in French). To add chord changes, write them as <code class="set">"D:m7 | G:7 | C:maj7 C:7 | …"</code>, one bar between two bar lines. Generated files automatically check the keyboard range and the length of every bar.</p>
+  </section>
+
+  <section>
+    <h2>Community and useful links</h2>
+    <div class="grid">
+      <div class="card"><h3>Official site</h3><p>Browser version, QWERTY sheets, game overview.</p><a class="more" href="https://pianoglow.com" rel="noopener">pianoglow.com →</a></div>
+      <div class="card"><h3>Official Discord</h3><p>The community's main meeting place.</p><a class="more" href="https://discord.gg/pianoglow" rel="noopener">Join →</a></div>
+      <div class="card"><h3>Steam Workshop</h3><p>Songs shared by players, installed through Steam.</p><a class="more" href="https://store.steampowered.com/app/3499520/" rel="noopener">Steam page →</a></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Contributing</h2>
+    <p>Got chord changes, an exercise or a tip? Chord changes must come from a verifiable source with the bars shown: a Real Book, a songbook or a published chart. For copyrighted songs we publish the chords only, never the melody or lyrics.</p>
+  </section>
+</main>
+
+<footer class="site"><div class="wrap">
+  PianoGlow Hub is an unofficial fan site. It is not affiliated with or endorsed by PianoGlow or its creators.
+  · Code <a href="https://github.com/decarvalhoe/pianoglow-hub/blob/main/LICENSE">MIT</a>, content <a href="https://github.com/decarvalhoe/pianoglow-hub/blob/main/LICENSE-CONTENU.md">CC BY 4.0</a>
+</div></footer>
+</body>
+</html>

@@ -29,17 +29,18 @@ def slug(text):
 
 
 def read_fiches(src):
-    """FICHIER -> {difficulty, credit} depuis Workshop/**/fiches/*.txt."""
+    """FICHIER -> {difficulty, credit, titleEn} depuis Workshop/**/fiches/*.txt."""
     meta = {}
     for f in (src / "Workshop").rglob("fiches/*.txt"):
         text = f.read_text(encoding="utf-8")
-        fields = dict(re.findall(r"^(FICHIER|DIFFICULTÉ)\s*:\s*(.+)$", text, re.M))
+        fields = dict(re.findall(r"^(FICHIER|DIFFICULTÉ|TITRE)\s*:\s*(.+)$", text, re.M))
         if "FICHIER" not in fields:
             continue
         credit = re.search(r"Original tune by (.+?)[.(]", text)
         meta[fields["FICHIER"].strip()] = {
             "difficulty": fields.get("DIFFICULTÉ", "").strip() or None,
             "credit": credit.group(1).strip() if credit else None,
+            "titleEn": fields["TITRE"].split(" | ")[0].strip() if "TITRE" in fields else None,
         }
     return meta
 

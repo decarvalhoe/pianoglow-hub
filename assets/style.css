@@ -39,6 +39,8 @@ header.site .wrap { display: flex; align-items: center; gap: 24px; min-height: 6
 .brand span { background: var(--glow); -webkit-background-clip: text; background-clip: text; color: transparent; }
 nav.main { display: flex; gap: 4px; flex-wrap: wrap; }
 nav.main a { color: var(--muted); text-decoration: none; padding: 6px 12px; border-radius: 999px; }
+.lang { margin-left: auto; color: var(--muted); text-decoration: none; font-size: .9rem; border: 1px solid var(--line); padding: 4px 12px; border-radius: 999px; }
+.lang:hover { color: var(--text); }
 nav.main a:hover, nav.main a[aria-current="page"] { color: var(--text); background: var(--card); }
 
 /* Bandeau d'accueil */

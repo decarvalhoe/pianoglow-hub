@@ -11,6 +11,7 @@ Ce site n'est ni affilié à PianoGlow ni approuvé par ses créateurs.
 | Chemin | Rôle |
 |---|---|
 | `index.html`, `morceaux.html`, `astuces.html`, `outils.html` | Pages du site (HTML statique, sans framework) |
+| `en/` | Version anglaise des pages (`index`, `songs`, `tips`, `tools`) |
 | `assets/` | Feuille de style et script de la base de morceaux |
 | `content/morceaux/<pack>/*.musicxml` | Les morceaux téléchargeables |
 | `content/morceaux/meta.json` | Difficulté et auteur original de chaque morceau |

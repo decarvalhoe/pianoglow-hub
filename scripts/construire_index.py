@@ -67,6 +67,7 @@ def describe(path, meta):
         "chords": chords,
         "difficulty": info.get("difficulty"),
         "credit": info.get("credit"),
+        "titleEn": info.get("titleEn"),
     }
 
 

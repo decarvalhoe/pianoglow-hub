@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tips · PianoGlow Hub</title>
+<meta name="description" content="PianoGlow tips and settings: small MIDI keyboards, fingerings, 3D hands, importing songs, loops and practice.">
+<link rel="alternate" hreflang="fr" href="../astuces.html">
+<link rel="alternate" hreflang="en" href="tips.html">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="index.html"><span>PianoGlow</span> Hub</a>
+  <nav class="main">
+    <a href="index.html">Home</a>
+    <a href="songs.html">Songs</a>
+    <a href="tips.html" aria-current="page">Tips</a>
+    <a href="tools.html">Tools</a>
+  </nav>
+  <a class="lang" href="../astuces.html" hreflang="fr" lang="fr">Français</a>
+</div></header>
+
+<main class="wrap">
+  <section>
+    <h2>Tips and settings</h2>
+    <p class="note">Setting names are written as they appear in the game's menus (December 2026 version). Where they sit can change between updates. If a name has changed, let us know.</p>
+    <nav class="toc">
+      <a href="#small-keyboard">Small MIDI keyboard</a>
+      <a href="#fingering">Fingering and hands</a>
+      <a href="#import">Importing songs</a>
+      <a href="#practice">Practising well</a>
+      <a href="#modes">Training modes</a>
+      <a href="#jazz">Jazz and swing</a>
+    </nav>
+
+    <h2 id="small-keyboard">Playing on a small keyboard (25, 37, 49 keys)</h2>
+    <div class="card tip">
+      <h3>1. Tell the game your keyboard size</h3>
+      <ol>
+        <li><code class="set">Settings → System → Key Count</code>: set it to your number of keys (37 for an Akai MPK Mini Plus).</li>
+        <li>The <code class="set">Match My Keyboard</code> window opens: press the lowest key, then the highest key of your keyboard.</li>
+        <li>Leave <code class="set">Auto Starting Note</code> on. If you change octave with your keyboard's <kbd>Octave −/+</kbd> buttons, the game shifts its keyboard to follow.</li>
+      </ol>
+    </div>
+    <div class="card tip">
+      <h3>2. Bring out-of-range notes back</h3>
+      <ul>
+        <li><code class="set">Fit Notes To Keyboard</code> (Practice and Playback settings, on by default): notes that are too low or too high are moved into the keyboard shown on screen. It only works if <code class="set">Key Count</code> is set correctly.</li>
+        <li>To adapt a song once and for all: MIDI editor → <code class="set">Fit To Smaller Keyboard</code>. It rearranges the song while keeping the melody, the chords and the hand split, then saves a fitted MIDI. The target can be set from 25 to 76 keys. This is a paid-version feature.</li>
+      </ul>
+    </div>
+    <div class="card tip">
+      <h3>3. Pick songs that already fit</h3>
+      <p>In the <a href="songs.html?keys=37">song database</a>, the "37 keys" filter shows only files whose whole range fits your keyboard: no fitting needed.</p>
+    </div>
+
+    <h2 id="fingering">Fingering and hand position</h2>
+    <div class="card tip">
+      <h3>See which finger plays which note</h3>
+      <ul>
+        <li><code class="set">Show Finger Numbers</code>: shows finger numbers on the sheet and on the falling notes (1 = thumb, 5 = little finger).</li>
+        <li>The fingering source has three options. <em>AI suggestions</em>: computed by AI. <em>Sheet + AI</em>: fingerings written in the score, completed by AI. <em>Sheet Only</em>: written fingerings only. With this site's files that include fingerings, choose <em>Sheet + AI</em>.</li>
+        <li><code class="set">AI Fingering (Beta)</code>: computes a finger for every note while keeping hand jumps small.</li>
+      </ul>
+    </div>
+    <div class="card tip">
+      <h3>3D virtual hands</h3>
+      <p>3D hands play the song for you: you can see the thumb pass under, the stretches and the hand moving along the keyboard. Watch a hard passage in playback at a slow tempo first, then play it.</p>
+    </div>
+    <div class="card tip">
+      <h3>Fix a fingering</h3>
+      <p>Annotation pencil on the sheet → "finger" tool → click a note to choose its finger. Your fingerings are saved for that song, and to your account if you're signed in.</p>
+    </div>
+
+    <h2 id="import">Importing your own songs</h2>
+    <div class="card tip">
+      <ul>
+        <li>Supported formats: <strong>MIDI</strong> and <strong>MusicXML</strong> (.musicxml, .xml).</li>
+        <li><code class="set">Songs → Local Files</code> for one file, or point the game at a whole folder.</li>
+        <li>Prefer MusicXML over MIDI when you can: it keeps the hand split, chord symbols and fingerings.</li>
+        <li>To share: the <strong>Steam Workshop</strong> button in the main menu. Items are public and linked to your Steam account. To change an item, update it rather than publishing it again, or it will show up twice.</li>
+      </ul>
+    </div>
+
+    <h2 id="practice">Practising well</h2>
+    <div class="card tip">
+      <ul>
+        <li><strong>Loop</strong>: mark the start and end of a hard passage to repeat it, then save the loop to find it again next time.</li>
+        <li><code class="set">Pause Until Scored</code>: the game waits until you play the right chord. Three options: once after resuming, after every chord, or never. "After every chord" is ideal for sight-reading.</li>
+        <li>Turn the falling notes off to play from the lit keys only, then from the sheet only: good reading practice.</li>
+        <li>Annotation pencil: draw, highlight or write on the sheet. Your marks are saved for that song.</li>
+        <li>One hand at a time: turn off the other hand's track in the track settings, then put both hands together.</li>
+      </ul>
+    </div>
+
+    <h2 id="modes">Built-in training modes</h2>
+    <div class="card tip">
+      <ul>
+        <li><strong>Scales &amp; Arpeggios</strong>: guided scales and arpeggios, with finger numbers on the lit keys. A short posture lesson shows two common mistakes: the wrist held too high, and the thumb or little finger lifting off the keys.</li>
+        <li><strong>Chord Labs</strong>: chords and scales shown on the keyboard with finger numbers, for the hand of your choice.</li>
+        <li>Ear, rhythm and chord training, and sight-reading (<em>Sheet Music Trainer</em>).</li>
+      </ul>
+    </div>
+
+    <h2 id="jazz">Jazz and swing</h2>
+    <div class="card tip">
+      <p>PianoGlow currently plays swing eighths straight. On jazz chord changes, keep the metronome on and feel the swing yourself. The bossa nova files in the database use straight eighths, so they aren't affected.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site"><div class="wrap">
+  PianoGlow Hub is an unofficial fan site. It is not affiliated with or endorsed by PianoGlow or its creators.
+  · Code <a href="https://github.com/decarvalhoe/pianoglow-hub/blob/main/LICENSE">MIT</a>, content <a href="https://github.com/decarvalhoe/pianoglow-hub/blob/main/LICENSE-CONTENU.md">CC BY 4.0</a>
+</div></footer>
+</body>
+</html>

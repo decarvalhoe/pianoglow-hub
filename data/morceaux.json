@@ -52,7 +52,8 @@
    "Gmaj7"
   ],
   "difficulty": "Normal",
-  "credit": null
+  "credit": null,
+  "titleEn": "Bossa Nova Rhythm on ii-V-I – 12 keys"
  },
  {
   "id": "bossa-nova/02-grille-type-garota-de-ipanema-fa",
@@ -84,7 +85,8 @@
    "C7b9b5"
   ],
   "difficulty": "Intermediate",
-  "credit": "Antonio Carlos Jobim / Vinicius de Moraes"
+  "credit": "Antonio Carlos Jobim / Vinicius de Moraes",
+  "titleEn": "The Girl from Ipanema Changes (F) – Bossa Comping"
  },
  {
   "id": "bossa-nova/03-grille-type-insensatez-re-mineur",
@@ -117,7 +119,8 @@
    "E7b9"
   ],
   "difficulty": "Normal",
-  "credit": "Antonio Carlos Jobim / Vinicius de Moraes"
+  "credit": "Antonio Carlos Jobim / Vinicius de Moraes",
+  "titleEn": "How Insensitive Changes (D minor) – Bossa Comping"
  },
  {
   "id": "bossa-nova/04-grille-type-corcovado-do",
@@ -152,7 +155,8 @@
    "C6"
   ],
   "difficulty": "Normal",
-  "credit": "Antonio Carlos Jobim"
+  "credit": "Antonio Carlos Jobim",
+  "titleEn": "Corcovado Changes (C) – Bossa Comping"
  },
  {
   "id": "bossa-nova/05-grille-type-samba-de-uma-nota-so-si-bemol",
@@ -189,7 +193,8 @@
    "C7"
   ],
   "difficulty": "Normal",
-  "credit": "Antonio Carlos Jobim / Newton Mendonça"
+  "credit": "Antonio Carlos Jobim / Newton Mendonça",
+  "titleEn": "One Note Samba Changes (B♭) – Bossa Comping"
  },
  {
   "id": "bossa-nova/06-grille-type-meditacao-do",
@@ -219,7 +224,8 @@
    "G7"
   ],
   "difficulty": "Normal",
-  "credit": "Antonio Carlos Jobim / Newton Mendonça"
+  "credit": "Antonio Carlos Jobim / Newton Mendonça",
+  "titleEn": "Meditation Changes (C) – Bossa Comping"
  },
  {
   "id": "bossa-nova/07-grille-type-wave-re",
@@ -260,7 +266,8 @@
    "A7b9"
   ],
   "difficulty": "Intermediate",
-  "credit": "Antonio Carlos Jobim"
+  "credit": "Antonio Carlos Jobim",
+  "titleEn": "Wave Changes (D) – Bossa Comping"
  },
  {
   "id": "bossa-nova/08-grille-type-o-amor-em-paz-once-i-loved-re-mineur",
@@ -302,7 +309,8 @@
    "Dm6"
   ],
   "difficulty": "Intermediate",
-  "credit": "Antonio Carlos Jobim / Vinicius de Moraes"
+  "credit": "Antonio Carlos Jobim / Vinicius de Moraes",
+  "titleEn": "Once I Loved Changes (D minor) – Bossa Comping"
  },
  {
   "id": "bossa-nova/09-grille-type-triste-la",
@@ -342,7 +350,8 @@
    "B7"
   ],
   "difficulty": "Intermediate",
-  "credit": "Antonio Carlos Jobim"
+  "credit": "Antonio Carlos Jobim",
+  "titleEn": "Triste Changes (A) – Bossa Comping"
  },
  {
   "id": "bossa-nova/10-grille-type-desafinado-fa",
@@ -386,7 +395,8 @@
    "F6"
   ],
   "difficulty": "Hard",
-  "credit": "Antonio Carlos Jobim / Newton Mendonça"
+  "credit": "Antonio Carlos Jobim / Newton Mendonça",
+  "titleEn": "Desafinado Changes (F) – Bossa Comping"
  },
  {
   "id": "bossa-nova/11-grille-type-blue-bossa-rythme-bossa-do-mineur",
@@ -412,7 +422,8 @@
    "D♭maj7"
   ],
   "difficulty": "Normal",
-  "credit": "Kenny Dorham"
+  "credit": "Kenny Dorham",
+  "titleEn": "Blue Bossa Changes (C minor) – Bossa Rhythm"
  },
  {
   "id": "echauffement/01-positions-des-cinq-doigts",
@@ -430,7 +441,8 @@
   "keysNeeded": 31,
   "chords": [],
   "difficulty": "Beginner",
-  "credit": null
+  "credit": null,
+  "titleEn": "5-Finger Positions – all 12 keys"
  },
  {
   "id": "echauffement/02-hanon-n1",
@@ -448,7 +460,8 @@
   "keysNeeded": 34,
   "chords": [],
   "difficulty": "Normal",
-  "credit": null
+  "credit": null,
+  "titleEn": "Hanon No. 1 (37-key edition)"
  },
  {
   "id": "jazz/01-arpeges-de-septieme",
@@ -515,7 +528,8 @@
    "Gm7b5"
   ],
   "difficulty": "Normal",
-  "credit": null
+  "credit": null,
+  "titleEn": "7th-Chord Arpeggios – 12 keys"
  },
  {
   "id": "jazz/02-ii-v-i-majeur-shells-et-notes-guides",
@@ -570,7 +584,8 @@
    "Gmaj7"
   ],
   "difficulty": "Normal",
-  "credit": null
+  "credit": null,
+  "titleEn": "ii-V-I Major – Shells & Guide Tones, 12 keys"
  },
  {
   "id": "jazz/03-ii-v-i-majeur-voicings-sans-fondamentale",
@@ -625,7 +640,8 @@
    "Gmaj7"
   ],
   "difficulty": "Intermediate",
-  "credit": null
+  "credit": null,
+  "titleEn": "ii-V-I Major – Rootless Voicings, 12 keys"
  },
  {
   "id": "jazz/04-ii-v-i-mineur-voicings-sans-fondamentale",
@@ -680,7 +696,8 @@
    "Gm6"
   ],
   "difficulty": "Intermediate",
-  "credit": null
+  "credit": null,
+  "titleEn": "ii-V-i Minor – Rootless Voicings, 12 keys"
  },
  {
   "id": "jazz/05-gamme-blues",
@@ -698,7 +715,8 @@
   "keysNeeded": 36,
   "chords": [],
   "difficulty": "Beginner",
-  "credit": null
+  "credit": null,
+  "titleEn": "Blues Scale – 12 keys"
  },
  {
   "id": "jazz/06-grille-blues-jazz-en-fa",
@@ -725,7 +743,8 @@
    "C7"
   ],
   "difficulty": "Normal",
-  "credit": null
+  "credit": null,
+  "titleEn": "Jazz Blues in F – Changes & Voicings"
  },
  {
   "id": "jazz/07-grille-blues-jazz-en-si-bemol",
@@ -752,7 +771,8 @@
    "F7"
   ],
   "difficulty": "Normal",
-  "credit": null
+  "credit": null,
+  "titleEn": "Jazz Blues in B♭ – Changes & Voicings"
  },
  {
   "id": "jazz/08-grille-type-autumn-leaves-sol-mineur",
@@ -782,7 +802,8 @@
    "B♭7"
   ],
   "difficulty": "Intermediate",
-  "credit": null
+  "credit": null,
+  "titleEn": "Autumn Leaves Changes (G minor) – Comping Study"
  },
  {
   "id": "jazz/09-grille-rhythm-changes-section-a-si-bemol",
@@ -810,7 +831,8 @@
    "Edim7"
   ],
   "difficulty": "Hard",
-  "credit": null
+  "credit": null,
+  "titleEn": "Rhythm Changes, A Section (B♭) – Comping Study"
  },
  {
   "id": "jazz/10-grille-type-all-the-things-you-are-section-a",
@@ -837,7 +859,8 @@
    "Cmaj7"
   ],
   "difficulty": "Intermediate",
-  "credit": null
+  "credit": null,
+  "titleEn": "All the Things You Are Changes, A Section – Comping Study"
  },
  {
   "id": "jazz/11-grille-type-blue-bossa-do-mineur",
@@ -863,7 +886,8 @@
    "D♭maj7"
   ],
   "difficulty": "Normal",
-  "credit": null
+  "credit": null,
+  "titleEn": "Blue Bossa Changes (C minor) – Comping Study"
  },
  {
   "id": "jazz/12-grille-type-fly-me-to-the-moon-do",
@@ -892,7 +916,8 @@
    "Em7"
   ],
   "difficulty": "Normal",
-  "credit": null
+  "credit": null,
+  "titleEn": "Fly Me to the Moon Changes (C) – Comping Study"
  },
  {
   "id": "jazz/13-grille-type-satin-doll-do",
@@ -923,7 +948,8 @@
    "Fmaj7"
   ],
   "difficulty": "Intermediate",
-  "credit": null
+  "credit": null,
+  "titleEn": "Satin Doll Changes (C) – Comping Study"
  },
  {
   "id": "jazz/14-grille-type-take-the-a-train-do",
@@ -947,7 +973,8 @@
    "Fmaj7"
   ],
   "difficulty": "Normal",
-  "credit": null
+  "credit": null,
+  "titleEn": "Take the A Train Changes (C) – Comping Study"
  },
  {
   "id": "jazz/15-grille-type-take-five-5-4-mi-bemol-mineur",
@@ -976,7 +1003,8 @@
    "B♭7b9"
   ],
   "difficulty": "Intermediate",
-  "credit": "Paul Desmond"
+  "credit": "Paul Desmond",
+  "titleEn": "Take Five Changes (E♭ minor, 5/4) – Comping Study"
  },
  {
   "id": "jazz/16-grille-type-watermelon-man-fa",
@@ -998,7 +1026,8 @@
    "C9"
   ],
   "difficulty": "Beginner",
-  "credit": "Herbie Hancock"
+  "credit": "Herbie Hancock",
+  "titleEn": "Watermelon Man Changes (F) – Comping Study"
  },
  {
   "id": "tonalites-majeures/01-do-majeur",
@@ -1016,7 +1045,8 @@
   "keysNeeded": 29,
   "chords": [],
   "difficulty": "Beginner",
-  "credit": null
+  "credit": null,
+  "titleEn": "C major – Scale, Arpeggio & Chords"
  },
  {
   "id": "tonalites-majeures/02-sol-majeur",
@@ -1034,7 +1064,8 @@
   "keysNeeded": 29,
   "chords": [],
   "difficulty": "Beginner",
-  "credit": null
+  "credit": null,
+  "titleEn": "G major – Scale, Arpeggio & Chords"
  },
  {
   "id": "tonalites-majeures/03-re-majeur",
@@ -1052,7 +1083,8 @@
   "keysNeeded": 29,
   "chords": [],
   "difficulty": "Normal",
-  "credit": null
+  "credit": null,
+  "titleEn": "D major – Scale, Arpeggio & Chords"
  },
  {
   "id": "tonalites-majeures/04-la-majeur",
@@ -1070,7 +1102,8 @@
   "keysNeeded": 25,
   "chords": [],
   "difficulty": "Normal",
-  "credit": null
+  "credit": null,
+  "titleEn": "A major – Scale, Arpeggio & Chords"
  },
  {
   "id": "tonalites-majeures/05-mi-majeur",
@@ -1088,7 +1121,8 @@
   "keysNeeded": 29,
   "chords": [],
   "difficulty": "Normal",
-  "credit": null
+  "credit": null,
+  "titleEn": "E major – Scale, Arpeggio & Chords"
  },
  {
   "id": "tonalites-majeures/06-si-majeur",
@@ -1106,7 +1140,8 @@
   "keysNeeded": 25,
   "chords": [],
   "difficulty": "Intermediate",
-  "credit": null
+  "credit": null,
+  "titleEn": "B major – Scale, Arpeggio & Chords"
  },
  {
   "id": "tonalites-majeures/07-fa-diese-majeur",
@@ -1124,7 +1159,8 @@
   "keysNeeded": 29,
   "chords": [],
   "difficulty": "Intermediate",
-  "credit": null
+  "credit": null,
+  "titleEn": "F♯ major – Scale, Arpeggio & Chords"
  },
  {
   "id": "tonalites-majeures/08-re-bemol-majeur",
@@ -1142,7 +1178,8 @@
   "keysNeeded": 29,
   "chords": [],
   "difficulty": "Intermediate",
-  "credit": null
+  "credit": null,
+  "titleEn": "D♭ major – Scale, Arpeggio & Chords"
  },
  {
   "id": "tonalites-majeures/09-la-bemol-majeur",
@@ -1160,7 +1197,8 @@
   "keysNeeded": 29,
   "chords": [],
   "difficulty": "Intermediate",
-  "credit": null
+  "credit": null,
+  "titleEn": "A♭ major – Scale, Arpeggio & Chords"
  },
  {
   "id": "tonalites-majeures/10-mi-bemol-majeur",
@@ -1178,7 +1216,8 @@
   "keysNeeded": 29,
   "chords": [],
   "difficulty": "Normal",
-  "credit": null
+  "credit": null,
+  "titleEn": "E♭ major – Scale, Arpeggio & Chords"
  },
  {
   "id": "tonalites-majeures/11-si-bemol-majeur",
@@ -1196,7 +1235,8 @@
   "keysNeeded": 25,
   "chords": [],
   "difficulty": "Normal",
-  "credit": null
+  "credit": null,
+  "titleEn": "B♭ major – Scale, Arpeggio & Chords"
  },
  {
   "id": "tonalites-majeures/12-fa-majeur",
@@ -1214,7 +1254,8 @@
   "keysNeeded": 29,
   "chords": [],
   "difficulty": "Beginner",
-  "credit": null
+  "credit": null,
+  "titleEn": "F major – Scale, Arpeggio & Chords"
  },
  {
   "id": "tonalites-mineures/01-la-mineur",
@@ -1232,7 +1273,8 @@
   "keysNeeded": 25,
   "chords": [],
   "difficulty": "Beginner",
-  "credit": null
+  "credit": null,
+  "titleEn": "A minor – Scale, Arpeggio & Chords"
  },
  {
   "id": "tonalites-mineures/02-mi-mineur",
@@ -1250,7 +1292,8 @@
   "keysNeeded": 28,
   "chords": [],
   "difficulty": "Beginner",
-  "credit": null
+  "credit": null,
+  "titleEn": "E minor – Scale, Arpeggio & Chords"
  },
  {
   "id": "tonalites-mineures/03-si-mineur",
@@ -1268,7 +1311,8 @@
   "keysNeeded": 25,
   "chords": [],
   "difficulty": "Normal",
-  "credit": null
+  "credit": null,
+  "titleEn": "B minor – Scale, Arpeggio & Chords"
  },
  {
   "id": "tonalites-mineures/04-fa-diese-mineur",
@@ -1286,7 +1330,8 @@
   "keysNeeded": 28,
   "chords": [],
   "difficulty": "Intermediate",
-  "credit": null
+  "credit": null,
+  "titleEn": "F♯ minor – Scale, Arpeggio & Chords"
  },
  {
   "id": "tonalites-mineures/05-do-diese-mineur",
@@ -1304,7 +1349,8 @@
   "keysNeeded": 28,
   "chords": [],
   "difficulty": "Intermediate",
-  "credit": null
+  "credit": null,
+  "titleEn": "C♯ minor – Scale, Arpeggio & Chords"
  },
  {
   "id": "tonalites-mineures/06-sol-diese-mineur",
@@ -1322,7 +1368,8 @@
   "keysNeeded": 28,
   "chords": [],
   "difficulty": "Intermediate",
-  "credit": null
+  "credit": null,
+  "titleEn": "G♯ minor – Scale, Arpeggio & Chords"
  },
  {
   "id": "tonalites-mineures/07-mi-bemol-mineur",
@@ -1340,7 +1387,8 @@
   "keysNeeded": 28,
   "chords": [],
   "difficulty": "Intermediate",
-  "credit": null
+  "credit": null,
+  "titleEn": "E♭ minor – Scale, Arpeggio & Chords"
  },
  {
   "id": "tonalites-mineures/08-si-bemol-mineur",
@@ -1358,7 +1406,8 @@
   "keysNeeded": 25,
   "chords": [],
   "difficulty": "Intermediate",
-  "credit": null
+  "credit": null,
+  "titleEn": "B♭ minor – Scale, Arpeggio & Chords"
  },
  {
   "id": "tonalites-mineures/09-fa-mineur",
@@ -1376,7 +1425,8 @@
   "keysNeeded": 28,
   "chords": [],
   "difficulty": "Normal",
-  "credit": null
+  "credit": null,
+  "titleEn": "F minor – Scale, Arpeggio & Chords"
  },
  {
   "id": "tonalites-mineures/10-do-mineur",
@@ -1394,7 +1444,8 @@
   "keysNeeded": 28,
   "chords": [],
   "difficulty": "Normal",
-  "credit": null
+  "credit": null,
+  "titleEn": "C minor – Scale, Arpeggio & Chords"
  },
  {
   "id": "tonalites-mineures/11-sol-mineur",
@@ -1412,7 +1463,8 @@
   "keysNeeded": 28,
   "chords": [],
   "difficulty": "Normal",
-  "credit": null
+  "credit": null,
+  "titleEn": "G minor – Scale, Arpeggio & Chords"
  },
  {
   "id": "tonalites-mineures/12-re-mineur",
@@ -1430,6 +1482,7 @@
   "keysNeeded": 28,
   "chords": [],
   "difficulty": "Beginner",
-  "credit": null
+  "credit": null,
+  "titleEn": "D minor – Scale, Arpeggio & Chords"
  }
 ]
