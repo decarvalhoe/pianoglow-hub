@@ -22,8 +22,8 @@ COMMON_FR = (
     "sans fondamentale à la main droite sur 1, 2& et 4, avec anticipation du deuxième accord sur le 2& quand "
     "la mesure en contient deux."
 )
-SERIES_EN = "Part of the series “Bossa Nova for 37 keys” (11 items)."
-SERIES_FR = "Fait partie de la série « Bossa nova pour 37 touches » (11 éléments)."
+SERIES_EN = "Part of the series “Bossa Nova for 37 keys” (13 items)."
+SERIES_FR = "Fait partie de la série « Bossa nova pour 37 touches » (13 éléments)."
 GRID_EN = ("Chord changes only, no melody. Played twice: (1) held chords to learn the changes, "
            "(2) the same changes with the bossa nova rhythm. Then play the melody (from your own lead sheet) "
            "over the left-hand bass.")
@@ -58,6 +58,10 @@ ITEMS = [
      ("Desafinado", "Grille · Fa", notes(5, 9, 0, 4)), None, None, f"{JOBIM} / Newton Mendonça"),
     ("11", "Blue Bossa Changes (C minor) – Bossa Rhythm | 37 keys", "Normal",
      ("Blue Bossa", "Rythme bossa · do mineur", notes(0, 3, 7, 10)), None, None, "Kenny Dorham"),
+    ("12", "A Felicidade Changes (C minor) – Bossa Comping | 37 keys", "Intermediate",
+     ("A Felicidade", "Grille · do mineur", notes(0, 3, 7, 2)), None, None, f"{JOBIM} / Vinicius de Moraes"),
+    ("13", "Eu Pensei Changes (C♯ minor) – Bossa Comping | 37 keys", "Normal",
+     ("Eu Pensei", "Grille · do♯ mineur", notes(1, 4, 8, 3)), None, None, "Pedro Mizutani / Skinshape"),
 ]
 
 

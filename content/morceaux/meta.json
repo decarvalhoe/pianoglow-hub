@@ -317,16 +317,28 @@
   "credit": "Kenny Dorham",
   "titleEn": "Blue Bossa Changes (C minor) – Bossa Rhythm"
  },
- "bossa-nova/12-a-felicidade-accompagnement-bossa-do-mineur.mid": {
-  "name": "A Felicidade, accompagnement bossa (do mineur)",
+ "bossa-nova/12-grille-type-a-felicidade-do-mineur.musicxml": {
+  "name": "Grille type A Felicidade (do mineur)",
   "difficulty": "Intermediate",
   "credit": "Antonio Carlos Jobim / Vinicius de Moraes",
-  "titleEn": "A Felicidade – Bossa Piano Comping (C minor)"
+  "titleEn": "A Felicidade Changes (C minor) – Bossa Comping"
  },
- "bossa-nova/13-eu-pensei-accompagnement-bossa-do-diese-mineur.mid": {
-  "name": "Eu Pensei, accompagnement bossa (do dièse mineur)",
+ "bossa-nova/13-grille-type-eu-pensei-do-diese-mineur.musicxml": {
+  "name": "Grille type Eu Pensei (do dièse mineur)",
   "difficulty": "Normal",
   "credit": "Pedro Mizutani / Skinshape",
-  "titleEn": "Eu Pensei – Bossa Piano Comping (C♯ minor)"
+  "titleEn": "Eu Pensei Changes (C♯ minor) – Bossa Comping"
+ },
+ "bossa-nova/14-a-felicidade-accompagnement-bossa-midi-do-mineur.mid": {
+  "name": "A Felicidade, accompagnement bossa MIDI (do mineur)",
+  "difficulty": "Intermediate",
+  "credit": "Antonio Carlos Jobim / Vinicius de Moraes",
+  "titleEn": "A Felicidade – Bossa Piano Comping, MIDI (C minor)"
+ },
+ "bossa-nova/15-eu-pensei-accompagnement-bossa-midi-do-diese-mineur.mid": {
+  "name": "Eu Pensei, accompagnement bossa MIDI (do dièse mineur)",
+  "difficulty": "Normal",
+  "credit": "Pedro Mizutani / Skinshape",
+  "titleEn": "Eu Pensei – Bossa Piano Comping, MIDI (C♯ minor)"
  }
 }

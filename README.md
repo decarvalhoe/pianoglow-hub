@@ -52,7 +52,7 @@ Les difficultés et les auteurs sont lus dans les fiches `Workshop/**/fiches/*.t
 
 - Chaque fichier vérifie l'étendue du clavier et la durée de chaque mesure. Le pack de départ tient entièrement sur 37 touches (MIDI 48 à 84).
 - Pour les morceaux protégés par le droit d'auteur, on publie seulement la grille d'accords, sans mélodie ni paroles, sous le titre « Grille type … » ou « accompagnement … ».
-- Une grille doit venir d'une source vérifiable, avec les mesures (Real Book, songbook, grille publiée). Pas de grille recopiée de mémoire.
+- Une grille doit venir d'une source vérifiable, avec les mesures (Real Book, songbook, grille publiée), ou d'un accompagnement MIDI en accords seuls relevé mesure par mesure. Pas de grille recopiée de mémoire.
 - Pas de logo, d'image ni de texte repris du jeu ou du site officiel.
 
 ## Licences

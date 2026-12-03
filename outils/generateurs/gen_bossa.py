@@ -113,6 +113,23 @@ DESAFINADO = (DESAF_A + "G:m7 | A:7b9 | D:7 | D:7b9 | G:7b9 | G:7b9 | Gb:maj7 | 
               + DESAF_A + "G:m7 | Bb:m6 | F:maj7 | D:m7 | G:7 | G:7 | Eb:7 | Eb:7 | "
               "G:7 | G:m7 C:7 | F:6 | C:7")
 
+# Grilles relevées accord par accord dans des arrangements MIDI fournis par un contributeur
+# (2026-12-03), pas dans une grille publiée. Qualités ramenées à celles du moteur (m9 -> m7, etc.).
+FELICIDADE = ("C:m | C:m | Ab:9 | C:m | C:m | G:m/D | D:7b9 | G:m | "
+              "F:m7 Bb:13 | Eb:maj7 | C:7b9 | F:m7 | D:m7b5 G:13 | C:m | F:m | Bb:m7 | "
+              "Eb:13 | Ab:6 | G:13 | C:m | D:m7b5 G:13 | C:m7 | D:m7b5 G:13 | C:m | "
+              "F:m7 Bb:7b9 | Eb:6 | Ab:13 | Eb:maj7 | Eb:maj7 | Bb:m7 | Eb:13 | Ab:maj7 | "
+              "Ab:maj7 | F:m7 | Bb:13 | Eb:maj7 | Eb:maj7 | A:m7b5 | D:7b9 | G:m7 C:13 | "
+              "F:m7 Bb:13 | C:m7 | C:m7/Bb | C:m6/A | Ab:maj7 | C:m7 | D:m7b5 G:7b9 | C:m7 | "
+              "C:m7 | C:m | C:m | C:m | D:m7b5 G:13 | C:m | C:m | C:m | "
+              "D:m7b5 G:13 | C:m | C:m | C:m | Ab:9 | C:m | C:m | C:m | Eb:maj7#11/G")
+EU_PENSEI_A = "C#:m7 | B:9 | A:maj7 | G#:9 F#:9 | "
+EU_PENSEI = ("C#:m | B:9 | A:maj7 | G#:9 F#:9 | " + EU_PENSEI_A * 3 +
+             "C#:m7 B:9 | B:9 | A:maj7 F#:m7 | G#:9 C#:m7 | B:9 | B:9 | A:maj7 G#:9 | F#:9 G#:9 | "
+             "C#:m7 | B:9 | A:maj7 | G#:9 | C#:m | B:9 | A:maj7 | F#:9 | "
+             "C#:m7 | B:9 | A:maj7 | A:maj7 | F#:9 | G#:9 | B:9 | B:9 | "
+             + EU_PENSEI_A + "C#:m | B:9 | A:maj7 | G#:9 F#:9 | C#:m7 | E:maj7/G#")
+
 SONGS = [
     # (fichier, titre, armure, grille, tempo, mesures attendues)
     ("02 - Grille type Garota de Ipanema (Fa)", "Grille type Garota de Ipanema", -1, IPANEMA, 130, 40),
@@ -137,6 +154,11 @@ def main():
         files.append((fname, standard(title, key, chart, tempo)))
     files.append(("11 - Grille type Blue Bossa, rythme bossa (do mineur)",
                   standard("Grille type Blue Bossa", -3, BLUE_BOSSA, 130)))
+    files.append(("12 - Grille type A Felicidade (do mineur)",
+                  standard("Grille type A Felicidade", -3, FELICIDADE, 140)))
+    files.append(("13 - Grille type Eu Pensei (do dièse mineur)",
+                  standard("Grille type Eu Pensei", 4, EU_PENSEI, 92)))
+    assert [len(parse_chart(c)) for c in (FELICIDADE, EU_PENSEI)] == [65, 50]
     for name, s in files:
         lo, hi = s.save(out / f"{name}.musicxml")
         print(f"{name}: {len(s.measures)} mesures, MIDI {lo}-{hi}")
